@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PESA-X Maombi ya Mkopo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>PESA-X</h1>
+<p>Maombi ya Mkopo Mtandaoni</p>
+</header>
+
+<!-- PROGRESS BAR -->
+
+<div class="progress-container">
+
+<div class="progress-bar" id="progressBar"></div>
+
+<div class="steps">
+<span class="step active">1</span>
+<span class="step">2</span>
+<span class="step">3</span>
+<span class="step">4</span>
+</div>
+
+</div>
+
+<!-- STEP 1 -->
+
+<section class="step-section active">
+
+<h2>Hatua ya 1: Taarifa Binafsi</h2>
+
+<input type="text" id="name" placeholder="Majina yako matatu">
+
+<input type="text" id="region" placeholder="Mkoa unaoishi">
+
+<input type="text" id="phone" placeholder="Namba ya simu">
+
+<button onclick="nextStep()">Endelea</button>
+
+</section>
+
+
+<!-- STEP 2 -->
+
+<section class="step-section">
+
+<h2>Hatua ya 2: Maelezo ya Mkopo</h2>
+
+<input type="number" id="amount" placeholder="Kiasi cha mkopo">
+
+<select id="interest">
+
+<option value="6">Riba 6%</option>
+<option value="8">Riba 8%</option>
+
+</select>
+
+<select id="months">
+
+<option value="3">Miezi 3</option>
+<option value="6">Miezi 6</option>
+<option value="12">Miezi 12</option>
+
+</select>
+
+<button onclick="calculateLoan()">Hesabu Mkopo</button>
+
+<div id="result"></div>
+
+<button onclick="nextStep()">Endelea</button>
+
+</section>
+
+
+<!-- STEP 3 -->
+
+<section class="step-section">
+
+<h2>Hatua ya 3: Uthibitisho</h2>
+
+<label>Pakia Kitambulisho cha NIDA</label>
+
+<input type="file" id="idupload">
+
+<img id="preview">
+
+<button onclick="nextStep()">Endelea</button>
+
+</section>
+
+
+<!-- STEP 4 -->
+
+<section class="step-section">
+
+<h2>Hatua ya 4: Tuma Maombi</h2>
+
+<p>Bonyeza kitufe hapa chini kutuma maombi yako kupitia WhatsApp.</p>
+
+<button onclick="sendWhatsApp()">Tuma Maombi WhatsApp</button>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
